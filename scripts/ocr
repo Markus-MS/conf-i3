@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+#
+# Copyright (C) 2021 Andreas Lindlbauer
+# Licensed under the terms of EUPLv1.2.
+#
+# i3blocks blocklet script to monitor the (nord)vpn connection
+
+flameshot gui --raw | tesseract stdin stdout | xclip -in -selection clipboard
